@@ -48,7 +48,7 @@ while ($row = sqlsrv_fetch_array($regQuery, SQLSRV_FETCH_ASSOC)) {
   </style>
 </head>
 <body>
-<!-- Include Navbar -->
+<!-- Include Navbar -->  
 <?php require_once __DIR__ . '/../app/includes/navbar.php'; ?>
 
 <div class="container my-5">
