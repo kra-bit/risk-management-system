@@ -1,0 +1,38 @@
+
+    body {
+      background: palegoldenrod;
+      font-family: 'Segoe UI', sans-serif;
+    }
+    .container {
+      background: #fff;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.08);
+    }
+    h3 {
+      color: #2e86c1;
+      font-weight: 600;
+      text-align: center;
+      margin-bottom: 25px;
+    }
+    .table thead th {
+      background-color: #2980b9;
+      color: #fff;
+      text-align: center;
+      vertical-align: middle;
+    }
+    .form-control, .form-select {
+      font-size: 0.9rem;
+    }
+    .btn-success {
+      float: right;
+      margin-top: 15px;
+      padding: 10px 25px;
+    }
+    .effectiveness-select {
+      min-width: 150px;
+    }
+    td, th {
+      vertical-align: middle !important;
+    }
+  

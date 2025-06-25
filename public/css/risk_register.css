@@ -1,0 +1,78 @@
+  
+    body {
+      background-color: palegoldenrod;
+      font-family: 'Segoe UI', sans-serif;
+      font-size: 13px;
+      padding: 20px;
+    }
+    .title {
+      font-weight: bold;
+      font-size: 20px;
+      color: #1f618d;
+      text-align: center;
+    }
+    .sub-title {
+      font-size: 14px;
+      text-align: center;
+      color: #566573;
+    }
+    #searchInput {
+      width: 100%;
+      padding: 8px;
+      margin-top: 10px;
+      font-size: 14px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+    table {
+      margin-top: 20px;
+      width: 100%;
+      border-collapse: collapse;
+      table-layout: auto;
+    }
+    thead th {
+      background-color: #2980b9;
+      color: #fff;
+      text-align: center;
+      vertical-align: middle;
+      font-size: 12px;
+    }
+    tbody td {
+      background-color: #ffffff;
+      padding: 6px;
+      vertical-align: top;
+    }
+    tfoot td {
+      background-color: #fdf2e9;
+      padding: 6px;
+    }
+    .delete-btn {
+      background-color: #dc3545;
+      color: #fff;
+      border: none;
+      padding: 6px 10px;
+      font-size: 13px;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    .delete-btn:hover {
+      background-color: #c82333;
+    }
+    #addRiskBtn {
+      background-color: #007bff;
+      color: #fff;
+      padding: 8px 12px;
+      border: none;
+      border-radius: 5px;
+    }
+    #addRiskBtn:hover {
+      background-color: #0069d9;
+    }
+    input,
+    select {
+      font-size: 13px;
+    }
+    th[rowspan="2"] {
+      vertical-align: middle;
+    }
+  

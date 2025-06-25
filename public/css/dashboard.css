@@ -1,0 +1,49 @@
+<style>
+    html, body {
+      height: 100%;
+      margin: 0;
+      background: linear-gradient(to right, #f7f7f7, #f2f2f2);
+    }
+    .sidebar {
+      min-height: 100vh;
+      background-color: #2c3e50;
+      color: #ecf0f1;
+      display: flex;
+      flex-direction: column;
+      padding-top: 20px;
+    }
+    .sidebar a {
+      color: #bdc3c7;
+      text-decoration: none;
+      padding: 12px 20px;
+      display: block;
+      transition: background 0.2s, color 0.2s;
+    }
+    .sidebar a:hover,
+    .sidebar a.active {
+      background-color: #34495e;
+      color: #ffffff;
+    }
+    .main-content {
+      padding: 30px;
+      background-color: #f8f9fa;
+      min-height: 100vh;
+    }
+    .card-summary {
+      background: #ffffff;
+      border-left: 5px solid #0d6efd;
+      border-radius: 6px;
+      padding: 20px;
+      box-shadow: 0 1px 5px rgba(0, 0, 0, 0.08);
+      text-align: center;
+    }
+    .card-summary h5 {
+      margin-bottom: 10px;
+      font-size: 1.2rem;
+      color: #333;
+    }
+    .card-summary p {
+      font-size: 1.5rem;
+      color: #0d6efd;
+    }
+  </style>

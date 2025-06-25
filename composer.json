@@ -1,0 +1,14 @@
+{
+    "name": "chishachomba/erms",
+    "version": "1.0.0",
+    "autoload": {
+        "psr-4": {
+            "Chishachomba\\Erms\\": "src/"
+        }
+    },
+    "require": {
+        "phpoffice/phpspreadsheet": "^4.0",
+        "dompdf/dompdf": "^3.1",
+        "vlucas/phpdotenv": "^5.6"
+    }
+}

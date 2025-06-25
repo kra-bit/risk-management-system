@@ -1,0 +1,38 @@
+  
+    body {
+      background-color: palegoldenrod;
+      font-family: 'Segoe UI', sans-serif;
+    }
+    .section-card {
+      background-color: #ffffff;
+      border-radius: 8px;
+      padding: 20px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    .form-label {
+      font-weight: 600;
+      color: #154360;
+    }
+    .section-header {
+      color: #1f3b70;
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+    .table thead {
+      background-color: #1f618d;
+      color: #ffffff;
+    }
+    .btn-warning, .btn-danger {
+      font-size: 0.85rem;
+    }
+    .modal-header {
+      background-color: #2e86c1;
+      color: white;
+    }
+    .modal-footer .btn-success {
+      background-color: #28b463;
+    }
+    .modal-footer .btn-secondary {
+      background-color: #aab7b8;
+    }
+  

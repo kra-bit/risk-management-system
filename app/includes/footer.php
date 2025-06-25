@@ -1,0 +1,1 @@
+<?php echo '<footer>Footer Placeholder</footer>'; ?>

@@ -1,0 +1,15 @@
+ERMS/
+├── app/
+│   ├── helpers/
+│   └── includes/
+├── public/
+│   ├── assets/
+│   ├── risk_input_form.php
+│   └── ...
+├── vendor/                 # Auto-generated
+├── .env                   # Actual env file
+├── .env.example
+├── .gitignore
+├── composer.json
+├── README.md
+└── connect.php            # Or move this to app/includes/connect.php
