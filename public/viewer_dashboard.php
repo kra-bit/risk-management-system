@@ -56,7 +56,7 @@ require_once __DIR__ .'/../app/auth/check_login.php';
 </head>
 <body>
 
-<?php require_once __DIR__ . '/../app/includes/dashboard_nav.php'; ?>
+<?php require_once __DIR__ . '/../app/includes/viewer_navbar.php'; ?>
 
 <div class="container-fluid">
   <div class="dashboard-header text-center mb-4">
@@ -71,7 +71,7 @@ require_once __DIR__ .'/../app/auth/check_login.php';
           <div class="card-body">
             <h5 class="card-title">📚 Map Regulations</h5>
             <p class="card-text">Mapp Risks and Regulations.</p>
-            <a href="../public/map_regulation.php" class="btn btn-outline-primary">Open Register</a>
+            <a href="../public/map_regulation.php" class="btn btn-outline-primary">Map Regulations</a>
           </div>
         </div>
       </div>
@@ -81,7 +81,7 @@ require_once __DIR__ .'/../app/auth/check_login.php';
           <div class="card-body">
             <h5 class="card-title">🚫 Regulatory Gaps</h5>
             <p class="card-text">View and manage unmapped Risks and Regulations.</p>
-            <a href="../public/regulatory_gaps.php" class="btn btn-outline-secondary">View Sources</a>
+            <a href="../public/regulatory_gaps.php" class="btn btn-outline-secondary">Regulatory Gaps</a>
           </div>
         </div>
       </div>
