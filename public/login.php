@@ -24,6 +24,9 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                 case 'analyst':
                     header("Location: analyst_dashboard.php");
                     break;
+                case 'viewer':
+                    header("Location: viewer_dashboard.php");
+                    break;
                 default:
                     echo "Unknown role. Please contact system admin.";
             }
