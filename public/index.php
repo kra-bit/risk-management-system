@@ -7,8 +7,10 @@ if (isset($_SESSION['username']) && isset($_SESSION['role'])) {
     $role = $_SESSION['role'];
     if ($role === 'admin') {
         header('Location: ../public/admin_dashboard.php');
-    } elseif ($role === 'user') {
+    } elseif ($role === 'analyst') {
         header('Location: ../public/analyst_dashboard.php');
+    } elseif ($role === 'viewer') {
+        header('Location: ../public/viewer_dashboard.php');
     } else {
         echo "Unknown role. Please contact system admin.";
     }

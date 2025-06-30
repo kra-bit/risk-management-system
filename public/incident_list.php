@@ -70,6 +70,8 @@ $departmentsResult = sqlsrv_query($conn, "SELECT DISTINCT Department FROM Incide
   </style>
 </head>
 <body>
+  <!-- include navbar -->
+   <?php require_once __DIR__ . '/../app/includes/navbar.php';?><br>
 <div class="container">
   <h4 class="text-danger mb-4 text-center">🚨 Reported Incidents</h4>
 

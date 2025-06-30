@@ -30,6 +30,9 @@ if (!$data) {
   </style>
 </head>
 <body>
+    <!-- include navbar -->
+   <?php require_once __DIR__ . '/../app/includes/navbar.php';?><br>
+   
 <div class="container mt-4">
   <h4 class="text-primary">📝 Review Compliance Checklist</h4>
 

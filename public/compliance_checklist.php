@@ -80,6 +80,7 @@ while ($row = sqlsrv_fetch_array($stmt, SQLSRV_FETCH_ASSOC)) {
       </tbody>
     </table>
     <button type="submit" class="btn btn-success">💾 Save Checklist</button>
+     <a href="view_compliance_checklist.php" class="btn btn-secondary">📋 View Compliance Submission</a>
   </form>
   <?php endif; ?>
 </div>

@@ -76,7 +76,9 @@ $stmt = sqlsrv_query($conn, $sql, $params);
   </style>
 </head>
 <body>
-
+  <!-- include navbar -->
+   <?php require_once __DIR__ . '/../app/includes/navbar.php';?><br>
+   
 <div class="container">
   <h4>📋 Risk Treatment Plans</h4>
 
