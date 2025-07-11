@@ -1,6 +1,7 @@
 <?php
 // DB connection
  require_once __DIR__ . '/../app/includes/connect.php';
+ require_once __DIR__ . '/../app/auth/check_login.php';
 
 // Add Category
 if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST['add'])) {
@@ -54,6 +55,8 @@ while ($row = sqlsrv_fetch_array($stmt, SQLSRV_FETCH_ASSOC)) {
      <link rel="stylesheet" href="../public/css/categories.css">
 </head>
 <body class="container py-4">
+  <!-- Include Navbar -->
+<?php require_once __DIR__ .'/../app/includes/navbar.php'; ?>
 
 <h2>Risk Category Management</h2>
 

@@ -1,0 +1,22 @@
+Array
+(
+    [RiskID] => RM-010
+    [Objective] => Development of Enterprise Risk Management Framework
+    [Description] => testing
+    [Category] => Operational
+    [Causes] => testing
+    [Consequence] => testing
+    [InherentLikelihood] => 2 - Unlikely
+    [InherentImpact] => 2 - Minor
+    [InherentScore] => 4 (Low)
+    [Controls] => Overtime for one (1) resource to clear backlogs
+    [ControlRating] => None
+    [ResidualLikelihood] => 2 - Unlikely
+    [ResidualImpact] => 1 - Insignificant
+    [ResidualScore] => 2 (Low)
+    [TreatmentOptions] => Take the Opportunity
+    [TreatmentActions] => Prioritise Risk Management Implementation
+    [Timeframe] => 2025-07-09
+    [RiskOwner] => admin
+    [Status] => New
+)
