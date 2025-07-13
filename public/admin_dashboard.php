@@ -20,6 +20,7 @@ require_once __DIR__ . '/../app/auth/functions.php';
     <nav class="col-md-3 col-lg-2 sidebar">
       <a href="#" class="active">🏠 Dashboard</a>
       <a href="manage_users.php">👥 Manage Users</a>
+      <a href="manage_risk_sources.php">🧾 Risk Sources</a>
       <a href="manage_risk_categories.php">📂 Risk Categories</a>
       <a href="risk_input_form.php">➕ Register New Risk</a>
       <a href="strategic_risk_register.php">📋 Risk Register</a>

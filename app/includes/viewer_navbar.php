@@ -20,6 +20,9 @@ if (!isset($_SESSION)) session_start();
         <li class="nav-item">
           <a class="nav-link <?= basename($_SERVER['PHP_SELF']) === 'regulatory_gaps.php' ? 'active text-white' : '' ?>" href="../public/regulatory_gaps.php">🚫 Regulatory Gaps</a>
         </li>
+        <li class="nav-item">
+          <a class="nav-link <?= basename($_SERVER['PHP_SELF']) === 'report_export.php' ? 'active text-white' : '' ?>" href="../public/report_export.php">📤 Export Reports</a>
+        </li>
 
       <div class="d-flex align-items-center">
         <span class="text-light me-3">

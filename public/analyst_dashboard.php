@@ -55,7 +55,7 @@ require_once __DIR__ .'/../app/auth/check_login.php';
   </style>
 </head>
 <body>
-
+<!--Include navbar-->
 <?php require_once __DIR__ . '/../app/includes/dashboard_nav.php'; ?>
 
 <div class="container-fluid">

@@ -26,6 +26,9 @@ if (!isset($_SESSION)) session_start();
         <li class="nav-item">
           <a class="nav-link <?= basename($_SERVER['PHP_SELF']) === 'assess_controls.php' ? 'active text-white' : '' ?>" href="../public/assess_controls.php">🛡️ Control Assessment</a>
         </li>
+        <li class="nav-item">
+          <a class="nav-link <?= basename($_SERVER['PHP_SELF']) === 'report_export.php' ? 'active text-white' : '' ?>" href="../public/report_export.php">📤 Export Reports</a>
+        </li
       </ul>
 
       <div class="d-flex align-items-center">

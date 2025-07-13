@@ -1,6 +1,6 @@
 <?php
 require_once __DIR__ .'/../app/includes/connect.php';
-
+require_once __DIR__ . '/../app/auth/check_login.php';
 // Add Source
 if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST['add'])) {
     $name = $_POST['name'] ?? '';
@@ -45,11 +45,19 @@ while ($row = sqlsrv_fetch_array($stmt, SQLSRV_FETCH_ASSOC)) {
 <head>
     <title>Manage Risk Sources</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <style>
+        body {
+            background-color: palegoldenrod;
+        }
+    </style>
 </head>
 <body class="container py-4">
 <!--navbar-->
-<?php require_once __DIR__ . '/../app/includes/dashboard_nav.php'; ?>
-
+<?php if($_SESSION['role']=='analyst') {
+    require_once __DIR__ . '/../app/includes/dashboard_nav.php'; 
+   } else {
+    require_once __DIR__ . '/../app/includes/navbar.php';
+} ?>
 <h2>Risk Source Management</h2>
 
 <!-- Search Form -->

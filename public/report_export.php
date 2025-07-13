@@ -24,7 +24,15 @@ logAction("Accessed Report Export Page");
 </head>
 <body>
 <!-- Include Navbar -->
-<?php require_once __DIR__ . '/../app/includes/navbar.php'; ?>
+<?php if($_SESSION['role']=='admin') {
+    require_once __DIR__ . '/../app/includes/navbar.php'; 
+   } else if ($_SESSION['role']=='analyst') {
+    require_once __DIR__ . '/../app/includes/dashboard_nav.php';
+} else {
+    // For viewers, include the viewer navigation bar
+  require_once __DIR__ . '/../app/includes/viewer_navbar.php';
+}
+?>
 <br>
 
 <div class="card">
