@@ -21,7 +21,7 @@ if (!is_array($data)) {
 
 // Defensive coding: check if all required fields exist
 $requiredFields = ['Objective', 'Description', 'Category', 'Causes', 'Consequence', 
-'InherentLikelihood', 'InherentImpact', 'InherentScore'];
+'InherentLikelihood', 'InherentImpact', 'InherentScore', 'Timeframe'];
 foreach ($requiredFields as $field) {
     if (!isset($data[$field])) {
         echo json_encode(['success' => false, 'error' => "Missing field: $field"]);
@@ -31,8 +31,8 @@ foreach ($requiredFields as $field) {
 
 $sql = "INSERT INTO StrategicRiskRegister (
     RiskID, Objective, Description, Category, Causes, Consequence, 
-    InherentLikelihood, InherentImpact, InherentScore
-) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)";
+    InherentLikelihood, InherentImpact, InherentScore, Timeframe
+) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)";
 
 // Prepare parameters for the SQL query
 // Ensure all parameters are properly sanitized and escaped
@@ -45,8 +45,12 @@ $params = [
     $data['Consequence'],
     $data['InherentLikelihood'],
     $data['InherentImpact'],
-    $data['InherentScore']
+    $data['InherentScore'],
+    $data['Timeframe']
 ];
+
+$params = array_values($data);
+$params[9] = date_create_from_format('Y-m-d', $params[9]);
 
 $stmt = sqlsrv_query($conn, $sql, $params);
 

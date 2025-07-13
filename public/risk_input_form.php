@@ -78,6 +78,11 @@ require_once __DIR__ . '/../app/auth/functions.php';
                 <label for="InherentScore" class="form-label">Calculated Inherent Score</label>
                 <input type="text" class="form-control" id="InherentScore" readonly>
               </div>
+              <div class="cl-md-6 mb-3">
+                <label for="Timeframe" class="form-label">Timeframe</label>
+                <input type="date" class="form-control" id="Timeframe">
+              </div>
+              
             </div>
           </div>
         </div>
