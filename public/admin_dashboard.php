@@ -3,6 +3,9 @@ require_once __DIR__ . '/../app/includes/connect.php';
 require_once __DIR__ . '/../app/auth/check_login.php';
 $_SESSION['role'] = 'admin'; // Ensure only admin can access this page
 require_once __DIR__ . '/../app/auth/functions.php';
+require_once __DIR__ . '/../app/helpers/log_action.php';
+
+logAction("Accessed Admin Dashboard Page");
 ?>
 <!DOCTYPE html>
 <html lang="en">
