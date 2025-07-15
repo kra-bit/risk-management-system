@@ -1,6 +1,10 @@
 <?php
 require_once __DIR__ .'/../app/includes/connect.php';
 require_once __DIR__ . '/../app/auth/check_login.php';
+require_once __DIR__ . '/../app/helpers/log_action.php';
+
+logAction("Accessed Risk Sources Page");
+
 // Add Source
 if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST['add'])) {
     $name = $_POST['name'] ?? '';

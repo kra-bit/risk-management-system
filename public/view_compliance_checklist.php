@@ -1,6 +1,9 @@
 <?php
 require_once __DIR__ . '/../app/includes/connect.php';
 require_once __DIR__ . '/../app/auth/check_login.php';
+require_once __DIR__ . '/../app/helpers/log_action.php';
+
+logAction("Accessed View Compliance Checklist Page");
 
 $sql = "SELECT cc.ChecklistID, cc.RiskID, srr.Description AS RiskDescription,
         reg.RegulationName, reg.Authority, cc.Status, cc.Remarks, cc.SubmittedBy, cc.SubmittedAt

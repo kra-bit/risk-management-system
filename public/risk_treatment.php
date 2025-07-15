@@ -1,6 +1,9 @@
 <?php
 require_once __DIR__ . '/../app/includes/connect.php';
 require_once __DIR__ . '/../app/auth/check_login.php';
+require_once __DIR__ . '/../app/helpers/log_action.php';
+
+logAction("Accessed Risk Treatment Page");
 
 // Fetch all risks for dropdown
 $sql = "SELECT RiskID, Description FROM StrategicRiskRegister ORDER BY RiskID DESC";

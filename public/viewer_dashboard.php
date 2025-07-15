@@ -1,5 +1,8 @@
 <?php
 require_once __DIR__ .'/../app/auth/check_login.php';
+require_once __DIR__ . '/../app/helpers/log_action.php';
+
+logAction("Accessed Viewer Dashboard Page");
 ?>
 
 <!DOCTYPE html>

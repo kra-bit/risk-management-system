@@ -2,6 +2,9 @@
 // DB connection
  require_once __DIR__ . '/../app/includes/connect.php';
  require_once __DIR__ . '/../app/auth/check_login.php';
+ require_once __DIR__ . '/../app/helpers/log_action.php';
+
+logAction("Accessed Manage Categories Page");
 
 // Add Category
 if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST['add'])) {

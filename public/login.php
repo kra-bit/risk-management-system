@@ -2,6 +2,9 @@
 // login.php
 session_start();
 require_once __DIR__ . '/../app/includes/connect.php'; // Adjust the path as necessary
+require_once __DIR__ . '/../app/helpers/log_action.php';
+
+logAction("Accessed Login Page");
 
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $username = trim($_POST['username']);
