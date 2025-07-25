@@ -54,8 +54,6 @@ GO
 CREATE TABLE controls (
     id INT PRIMARY KEY IDENTITY(1,1),
     description TEXT,
-    effectiveness_score INT,
-    FOREIGN KEY (risk_id) REFERENCES risks(id)
 );
 GO
 -- CONTROL RATING
@@ -94,7 +92,7 @@ GO
 -- Mapping table
 CREATE TABLE RiskRegulationMapping (
   MappingID INT PRIMARY KEY IDENTITY(1,1),
-  RiskID INT FOREIGN KEY REFERENCES StrategicRiskRegister(RiskID),
+  RiskID VARCHAR FOREIGN KEY REFERENCES StrategicRiskRegister(RiskID),
   RegulationID INT FOREIGN KEY REFERENCES Regulations(RegulationID)
 );
 GO
