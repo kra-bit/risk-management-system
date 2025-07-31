@@ -42,6 +42,15 @@ CREATE TABLE StrategicObjectives (
 	name NVARCHAR(255),
 );
 GO
+-- RISK SORCES TABLE
+CREATE TABLE risk_sources (
+    id INT IDENTITY(1,1) PRIMARY KEY,
+    name NVARCHAR(100),
+    parent_id INT NULL,
+    created_by NVARCHAR(100),
+    created_at DATETIME DEFAULT GETDATE()
+);
+GO
 -- RISK CATEGORIES TABLE
 CREATE TABLE risk_categories (
     id INT IDENTITY(1,1) PRIMARY KEY,
