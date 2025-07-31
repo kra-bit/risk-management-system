@@ -1,6 +1,6 @@
 -- USERS TABLE
 CREATE TABLE users (
-    user_id INT PRIMARY KEY IDENTITY(1,1),
+    user_id IDENTITY(1,1) PRIMARY KEY,
     username NVARCHAR(100),
     role NVARCHAR(50),
     password NVARCHAR(255)
@@ -38,51 +38,53 @@ CREATE TABLE StrategicRiskRegister(
 GO
 -- STRATEGIC OBJECTIVES
 CREATE TABLE StrategicObjectives (
-	id INT PRIMARY KEY IDENTITY(1,1),
+	id INT IDENTITY(1,1) PRIMARY KEY,
 	name NVARCHAR(255),
 );
 GO
 -- RISK CATEGORIES TABLE
 CREATE TABLE risk_categories (
-    id INT PRIMARY KEY IDENTITY(1,1),
+    id INT IDENTITY(1,1) PRIMARY KEY,
     name NVARCHAR(100),
     parent_id INT NULL,
+    created_by NVARCHAR(100),
+    created_at DATETIME DEFAULT GETDATE(),
     FOREIGN KEY (parent_id) REFERENCES risk_categories(id)
 );
 GO
 -- CONTROLS TABLE
 CREATE TABLE controls (
-    id INT PRIMARY KEY IDENTITY(1,1),
+    id INT IDENTITY(1,1) PRIMARY KEY,
     description TEXT,
 );
 GO
 -- CONTROL RATING
 CREATE TABLE ControlRatings (
-	id INT PRIMARY KEY IDENTITY(1,1),
+	id INT IDENTITY(1,1) PRIMARY KEY,
 	rating NVARCHAR(50)
 );
 GO
 -- LIKELIHOOD
 CREATE TABLE LikelihoodLevels (
-	id INT PRIMARY KEY IDENTITY(1,1),
+	id INT IDENTITY(1,1) PRIMARY KEY,
 	level NVARCHAR(50)
 );
 GO
 -- IMPACT
 CREATE TABLE ImpactLevels (
-	id INT PRIMARY KEY IDENTITY(1,1),
+	id INT IDENTITY(1,1) PRIMARY KEY,
 	level NVARCHAR(50)
 );
 GO
 -- RISK STATUSES    
 CREATE TABLE RiskStatuses (
-	id INT PRIMARY KEY IDENTITY(1,1),
+	id INT IDENTITY(1,1) PRIMARY KEY,
 	status NVARCHAR(50)
 );
 GO
 -- Regulation table
 CREATE TABLE Regulations (
-  RegulationID INT PRIMARY KEY IDENTITY(1,1),
+  RegulationID INT IDENTITY(1,1) PRIMARY KEY,
   RegulationName VARCHAR(255) NOT NULL,
   Description TEXT,
   Authority VARCHAR(255), -- e.g., ISO, NIST, GDPR
@@ -91,7 +93,7 @@ CREATE TABLE Regulations (
 GO
 -- Mapping table
 CREATE TABLE RiskRegulationMapping (
-  MappingID INT PRIMARY KEY IDENTITY(1,1),
+  MappingID INT IDENTITY(1,1) PRIMARY KEY,
   RiskID VARCHAR FOREIGN KEY REFERENCES StrategicRiskRegister(RiskID),
   RegulationID INT FOREIGN KEY REFERENCES Regulations(RegulationID)
 );
@@ -114,7 +116,7 @@ CREATE TABLE Incidents (
 GO
 -- COMPLIANCE CHECKLIST
 CREATE TABLE ComplianceChecklist (
-  ChecklistID INT PRIMARY KEY IDENTITY(1,1),
+  ChecklistID INT IDENTITY(1,1) PRIMARY KEY,
   RegulationID INT FOREIGN KEY REFERENCES Regulations(RegulationID),
   ControlPoint TEXT NOT NULL,
   Status VARCHAR(50), -- Compliant, Non-Compliant, Pending
@@ -123,9 +125,8 @@ CREATE TABLE ComplianceChecklist (
 );
 GO
 -- RISK TREATMENT PLANS
--- risk_treatment_plans table
 CREATE TABLE RiskTreatmentPlans (
-    TreatmentID INT PRIMARY KEY IDENTITY(1,1),
+    TreatmentID INT IDENTITY(1,1) PRIMARY KEY,
     RiskID VARCHAR(20) FOREIGN KEY REFERENCES StrategicRiskRegister(RiskID),
     Strategy VARCHAR(50),
     ActionPlan TEXT,
