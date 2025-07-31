@@ -42,7 +42,7 @@ CREATE TABLE StrategicObjectives (
 	name NVARCHAR(255),
 );
 GO
--- RISK SORCES TABLE
+-- RISK SOURCES TABLE
 CREATE TABLE risk_sources (
     id INT IDENTITY(1,1) PRIMARY KEY,
     name NVARCHAR(100),
