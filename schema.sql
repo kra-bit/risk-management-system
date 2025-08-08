@@ -1,6 +1,6 @@
 -- USERS TABLE
 CREATE TABLE users (
-    user_id IDENTITY(1,1) PRIMARY KEY,
+    user_id INT IDENTITY(1,1) PRIMARY KEY,
     username NVARCHAR(100),
     role NVARCHAR(50),
     password NVARCHAR(255)
@@ -8,7 +8,7 @@ CREATE TABLE users (
 GO   
 -- STRATEGIC RISK REGISTER 
 CREATE TABLE StrategicRiskRegister(
-	RiskID VARCHAR(20) PRIMARY KEY,
+	RiskID INT IDENTITY(1,1) PRIMARY KEY,
 	Objective TEXT,
 	Description TEXT,
 	Category VARCHAR(100),
@@ -103,14 +103,14 @@ GO
 -- Mapping table
 CREATE TABLE RiskRegulationMapping (
   MappingID INT IDENTITY(1,1) PRIMARY KEY,
-  RiskID VARCHAR FOREIGN KEY REFERENCES StrategicRiskRegister(RiskID),
+  RiskID INT FOREIGN KEY REFERENCES StrategicRiskRegister(RiskID),
   RegulationID INT FOREIGN KEY REFERENCES Regulations(RegulationID)
 );
 GO
 -- INCIDENTS TABLE
 CREATE TABLE Incidents (
     IncidentID INT IDENTITY(1,1) PRIMARY KEY,
-    RiskID VARCHAR(20) NOT NULL,
+    RiskID INT NOT NULL,
     IncidentDate DATE NOT NULL,
     Description NVARCHAR(MAX) NOT NULL,
     Department NVARCHAR(100),
