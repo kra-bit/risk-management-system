@@ -1,4 +1,6 @@
 -- USERS TABLE
+-- This table is used to store user information for the application.
+-- It includes fields for user ID, username, role, and password.
 CREATE TABLE users (
     user_id INT IDENTITY(1,1) PRIMARY KEY,
     username NVARCHAR(100),
@@ -7,6 +9,8 @@ CREATE TABLE users (
 );
 GO   
 -- STRATEGIC RISK REGISTER 
+-- This table is used to store strategic risks, their details, and associated controls.
+-- It includes fields for inherent and residual risk assessments, treatment options, and status.
 CREATE TABLE StrategicRiskRegister(
 	RiskID INT IDENTITY(1,1) PRIMARY KEY,
 	Objective TEXT,
@@ -37,12 +41,15 @@ CREATE TABLE StrategicRiskRegister(
 );
 GO
 -- STRATEGIC OBJECTIVES
+-- This table stores the strategic objectives of the organization
+-- which can be linked to risks in the Strategic Risk Register.
 CREATE TABLE StrategicObjectives (
 	id INT IDENTITY(1,1) PRIMARY KEY,
 	name NVARCHAR(255),
 );
 GO
 -- RISK SOURCES TABLE
+-- This table stores the sources of risks, such as internal, external, operational, etc.
 CREATE TABLE risk_sources (
     id INT IDENTITY(1,1) PRIMARY KEY,
     name NVARCHAR(100),
@@ -52,6 +59,8 @@ CREATE TABLE risk_sources (
 );
 GO
 -- RISK CATEGORIES TABLE
+-- This table stores the categories of risks, allowing for hierarchical categorization
+-- such as Operational, Financial, Strategic, Compliance, etc.
 CREATE TABLE risk_categories (
     id INT IDENTITY(1,1) PRIMARY KEY,
     name NVARCHAR(100),
@@ -62,36 +71,48 @@ CREATE TABLE risk_categories (
 );
 GO
 -- CONTROLS TABLE
+-- This table stores information about controls that can be applied to mitigate risks
+-- such as policies, procedures, technical controls, etc.
 CREATE TABLE controls (
     id INT IDENTITY(1,1) PRIMARY KEY,
     description TEXT,
 );
 GO
 -- CONTROL RATING
+-- This table stores the different ratings for controls
+-- such as Effective, Partially Effective, Ineffective, etc.
 CREATE TABLE ControlRatings (
 	id INT IDENTITY(1,1) PRIMARY KEY,
 	rating NVARCHAR(50)
 );
 GO
 -- LIKELIHOOD
+-- This table stores the different levels of likelihood for risks
+-- such as Low, Medium, High, etc.
 CREATE TABLE LikelihoodLevels (
 	id INT IDENTITY(1,1) PRIMARY KEY,
 	level NVARCHAR(50)
 );
 GO
 -- IMPACT
+-- This table stores the different levels of impact for risks
+-- such as Low, Medium, High, Critical, etc.
 CREATE TABLE ImpactLevels (
 	id INT IDENTITY(1,1) PRIMARY KEY,
 	level NVARCHAR(50)
 );
 GO
 -- RISK STATUSES    
+-- This table stores the different statuses a risk can have
+-- such as Open, Closed, Under Review, etc.
 CREATE TABLE RiskStatuses (
 	id INT IDENTITY(1,1) PRIMARY KEY,
 	status NVARCHAR(50)
 );
 GO
 -- Regulation table
+-- This table stores information about regulations that may apply to risks
+-- such as ISO standards, NIST guidelines, GDPR, etc.
 CREATE TABLE Regulations (
   RegulationID INT IDENTITY(1,1) PRIMARY KEY,
   RegulationName VARCHAR(255) NOT NULL,
@@ -101,6 +122,8 @@ CREATE TABLE Regulations (
 );
 GO
 -- Mapping table
+-- This table maps risks to regulations, allowing for multiple regulations per risk
+-- and multiple risks per regulation
 CREATE TABLE RiskRegulationMapping (
   MappingID INT IDENTITY(1,1) PRIMARY KEY,
   RiskID INT FOREIGN KEY REFERENCES StrategicRiskRegister(RiskID),
@@ -123,6 +146,8 @@ CREATE TABLE Incidents (
     FOREIGN KEY (RiskID) REFERENCES StrategicRiskRegister(RiskID)
 );
 GO
+-- COMPLIANCE CHECKLIST
+-- This table is used to track compliance with regulations for each risk
 CREATE TABLE ComplianceChecklist (
 	ChecklistID INT IDENTITY(1,1) NOT NULL,
 	RiskID INT NOT NULL,
@@ -135,17 +160,8 @@ CREATE TABLE ComplianceChecklist (
   FOREIGN KEY (RegulationID) REFERENCES Regulations(RegulationID)
 );
 GO
--- COMPLIANCE CHECKLIST
-CREATE TABLE ComplianceChecklist (
-  ChecklistID INT IDENTITY(1,1) PRIMARY KEY,
-  RegulationID INT FOREIGN KEY REFERENCES Regulations(RegulationID),
-  ControlPoint TEXT NOT NULL,
-  Status VARCHAR(50), -- Compliant, Non-Compliant, Pending
-  AssignedTo VARCHAR(100),
-  DueDate DATE
-);
-GO
 -- RISK TREATMENT PLANS
+-- This table is used to manage risk treatment plans for each risk
 CREATE TABLE RiskTreatmentPlans (
     TreatmentID INT IDENTITY(1,1) PRIMARY KEY,
     RiskID VARCHAR(20) FOREIGN KEY REFERENCES StrategicRiskRegister(RiskID),
