@@ -123,6 +123,18 @@ CREATE TABLE Incidents (
     FOREIGN KEY (RiskID) REFERENCES StrategicRiskRegister(RiskID)
 );
 GO
+CREATE TABLE ComplianceChecklist (
+	ChecklistID INT IDENTITY(1,1) NOT NULL,
+	RiskID INT NOT NULL,
+	RegulationID INT NOT NULL,
+	Status nvarchar(50) NOT NULL,
+	Remarks nvarchar(255) NULL,
+	SubmittedBy nvarchar(100) NULL, -- Compliant, Non-Compliant, Pending
+	SubmittedAt DATETIME DEFAULT GETDATE(),
+  FOREIGN KEY(RiskID) REFERENCES StrategicRiskRegister(RiskID),
+  FOREIGN KEY (RegulationID) REFERENCES Regulations(RegulationID)
+);
+GO
 -- COMPLIANCE CHECKLIST
 CREATE TABLE ComplianceChecklist (
   ChecklistID INT IDENTITY(1,1) PRIMARY KEY,
