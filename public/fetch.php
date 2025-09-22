@@ -21,6 +21,7 @@
     100% { opacity: 1; }
   }
 </style>
+
 <body>
 <table border="1" cellpadding="6" cellspacing="0" width="100%">
   <thead>
