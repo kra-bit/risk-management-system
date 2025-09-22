@@ -1,4 +1,5 @@
 <?php
+//$_SESSION['role'] ='admin'; // For testing purposes only. Remove in production.
 require_once __DIR__ . '/../app/includes/connect.php';
 require_once __DIR__ . '/../app/auth/check_login.php';
 require_once __DIR__ .'/../app/helpers/log_action.php';
@@ -71,6 +72,8 @@ while ($row = sqlsrv_fetch_array($stmt, SQLSRV_FETCH_ASSOC)) {
   </style>
 </head>
 <body>
+  <!-- Navigation Bar -->
+<?php require_once __DIR__ . '/../app/includes/navbar.php'; ?>
 
 <div class="container mt-4">
   <h4>📢 Risk Treatment Monitoring Dashboard</h4>

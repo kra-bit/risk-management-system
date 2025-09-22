@@ -1,22 +1,22 @@
 Array
 (
-    [RiskID] => RM-010
-    [Objective] => Development of Enterprise Risk Management Framework
+    [RiskID] => RM-015
+    [Objective] => Increasing market share
     [Description] => testing
-    [Category] => Operational
+    [Category] => Strategic
     [Causes] => testing
     [Consequence] => testing
-    [InherentLikelihood] => 2 - Unlikely
-    [InherentImpact] => 2 - Minor
-    [InherentScore] => 4 (Low)
+    [InherentLikelihood] => 3 - Moderate
+    [InherentImpact] => 3 - Moderate
+    [InherentScore] => 9 (High)
     [Controls] => Overtime for one (1) resource to clear backlogs
-    [ControlRating] => None
+    [ControlRating] => Needs Improvement
     [ResidualLikelihood] => 2 - Unlikely
-    [ResidualImpact] => 1 - Insignificant
-    [ResidualScore] => 2 (Low)
-    [TreatmentOptions] => Take the Opportunity
-    [TreatmentActions] => Prioritise Risk Management Implementation
-    [Timeframe] => 2025-07-09
-    [RiskOwner] => admin
+    [ResidualImpact] => 2 - Minor
+    [ResidualScore] => 4 (Low)
+    [TreatmentOptions] => Reduce/Treat
+    [TreatmentActions] => ï¿½ Appoint Risk Champions
+    [Timeframe] => 2025-09-18
+    [RiskOwner] => Managing Director
     [Status] => New
 )

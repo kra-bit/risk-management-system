@@ -9,7 +9,7 @@ $dotenv = Dotenv::createImmutable(__DIR__ . '/../../');
 $dotenv->load();
 
 // Read DB settings from .env
-$serverName = $_ENV['DB_HOST'] ?? 'localhost';
+$serverName = $_ENV['DB_HOST'] ?? 'localhost\SQLEXPRESS';
 $connectionOptions = [
     "Database"     => $_ENV['DB_DATABASE'] ?? 'erms_db',
     "Uid"          => $_ENV['DB_USERNAME'] ?? 'sa',
