@@ -1,0 +1,31 @@
+<div id="output"></div>
+<div id="loading" style="display:none;">⏳ Loading...</div>
+
+<script>
+async function loadRisks() {
+  const loading = document.getElementById("loading");
+  const output = document.getElementById("output");
+
+  try {
+    // Show spinner
+    loading.style.display = "block";
+    output.innerHTML = "";
+
+    const response = await fetch("/api/risks");
+    if (!response.ok) throw new Error("Network error");
+
+    const data = await response.json();
+
+    // Update UI
+    output.innerHTML = data.message;
+  } catch (error) {
+    output.innerHTML = `<span style="color:red;">Error loading risks</span>`;
+    console.error(error);
+  } finally {
+    // Hide spinner
+    loading.style.display = "none";
+  }
+}
+
+loadRisks();
+</script>
