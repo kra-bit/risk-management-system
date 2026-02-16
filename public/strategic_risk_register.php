@@ -21,7 +21,7 @@ if ($stmt === false) {
 <head>
   <meta charset="UTF-8">
   <title>Strategic Risk Register</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!--link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"-->
   <link rel="stylesheet" href="../public/css/risk_register.css">
 </head>
 <body>

@@ -163,7 +163,7 @@ require_once __DIR__ . '/../app/auth/functions.php';
       if (result.success) {
         alert("✅ Risk submitted successfully!");
         this.reset();
-        scoreField.value = '';
+        //scoreField.value = '';
       } else {
         alert("❌ Submission failed:\n" + JSON.stringify(result.error));
       }

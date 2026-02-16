@@ -8,7 +8,7 @@ error_reporting(E_ALL);
 header('Content-Type: application/json');
 
 require_once __DIR__ . '/../app/includes/connect.php'; // Include the database connection file
-require_once __DIR__ . '/../app/auth/functions.php'; // Include the functions file
+require_once __DIR__ . '/../app/auth/functions.php'; // Include the functions file 
 
 // Read and decode incoming JSON
 $data = json_decode(file_get_contents("php://input"), true);

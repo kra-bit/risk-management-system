@@ -17,7 +17,7 @@ logAction("Accessed Import Page");
       padding-top: 40px;
     }
     .container-custom {
-      max-width: 700px;
+      max-width: 500px;
       margin: auto;
       padding: 30px;
       background-color: white;
@@ -56,9 +56,11 @@ logAction("Accessed Import Page");
       <button type="button" class="btn btn-success btn-icon" onclick="importExcel()">
         📤 Import to Database
       </button>
+      <button>
       <a href="download_template.php" class="btn btn-secondary btn-icon">
         ⬇️ Download Template
       </a>
+      </button>
     </div>
   </form>
 
