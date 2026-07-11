@@ -16,7 +16,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         require_once __DIR__ . '/../app/helpers/log_action.php';
         logAction("Updated compliance checklist ID $checklistID to '$status'");
 
-        header("Location: view_compliance_checklist.php?updated=1");
+        header("Location: ../coreui/view_compliance_checklist.php?updated=1");
         exit;
     } else {
         die(print_r(sqlsrv_errors(), true));

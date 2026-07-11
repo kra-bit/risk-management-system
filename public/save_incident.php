@@ -7,8 +7,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $IncidentDate  = $_POST['IncidentDate'] ?? '';
     $Description   = $_POST['Description'] ?? '';
     $Department    = $_POST['Department'] ?? '';
-    $ReportedBy    = $_POST['ReportedBy'] ?? $_SESSION['username'];
-    $Severity      = $_POST['Severity'] ?? 'Medium';
+    $ReportedBy    = $_POST['ReportedBy'] ?? '';
+    $Severity      = $_POST['Severity'] ?? '';
     $RootCause     = $_POST['RootCause'] ?? null; // Optional field
 
     if (empty($RiskID) || empty($IncidentDate) || empty($Description)) {
@@ -29,7 +29,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     require_once __DIR__ .'/../app/helpers/log_action.php';
     logAction("Submitted new incident report for Risk ID: $RiskID");
 
-    header("Location: incident_list.php?success=1");
+    header("Location: ../coreui/incident_list.php?success=1");
     exit;
 } else {
     http_response_code(405);

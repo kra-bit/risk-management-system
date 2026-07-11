@@ -29,7 +29,7 @@ if (sqlsrv_fetch_array($check)) {
 $sql = "INSERT INTO StrategicRiskRegister (
     RiskID, Objective, Description, Category, Causes, Consequence, InherentLikelihood, InherentImpact, InherentScore,
     Controls, ControlRating, ResidualLikelihood, ResidualImpact, ResidualScore, TreatmentOptions, TreatmentActions, 
-    Timeframe,RiskOwner, Status
+    Timeframe, RiskOwner, Status
 ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?,?,?,?)";
 
 // Step 4: Prepare parameters (convert Timeframe to DateTime)

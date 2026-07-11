@@ -30,7 +30,7 @@ if (!sqlsrv_has_rows($stmt)) {
 ?>
 
 <table class="table table-bordered table-sm mt-3">
-  <thead class="table-light">
+  <thead class="table table-dark">
     <tr>
       <th>Regulation Name</th>
       <th>Authority</th>

@@ -1,22 +1,22 @@
 Array
 (
-    [RiskID] => RM-010
-    [Objective] => Strategic Risk Registers (Q1, Q2, Q3 & Q4)
+    [RiskID] => RM-011
+    [Objective] => Increasing market share
     [Description] => testing
-    [Category] => Strategic
-    [Causes] => testing
-    [Consequence] => testing
-    [InherentLikelihood] => 5 - Almost Certain
-    [InherentImpact] => 5 - Critical
-    [InherentScore] => 25 (Very High)
+    [Category] => Finance
+    [Causes] => test
+    [Consequence] => test
+    [InherentLikelihood] => 3 - Moderate
+    [InherentImpact] => 3 - Moderate
+    [InherentScore] => 9 (High)
     [Controls] => Overtime for one (1) resource to clear backlogs
     [ControlRating] => None
-    [ResidualLikelihood] => 3 - Moderate
-    [ResidualImpact] => 3 - Moderate
-    [ResidualScore] => 9 (High)
+    [ResidualLikelihood] => 1 - Rare
+    [ResidualImpact] => 2 - Minor
+    [ResidualScore] => 2 (Low)
     [TreatmentOptions] => Avoid/Terminate
     [TreatmentActions] => Prioritise Risk Management Implementation
-    [Timeframe] => 2025-12-27
-    [RiskOwner] => Chisha
+    [Timeframe] => 2026-04-07
+    [RiskOwner] => Chomba
     [Status] => New
 )

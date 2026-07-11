@@ -1,4 +1,5 @@
 <?php
+//$_SESSION['role'] = 'admin';
 require_once __DIR__ . '/../app/includes/connect.php';
 require_once __DIR__ . '/../app/auth/check_login.php';
 //$_SESSION['role'] = 'admin'; // Ensure only admin can access this page
@@ -9,16 +10,17 @@ logAction("Accessed Admin Dashboard Page");
 ?>
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title>Admin Dashboard | ERMS</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="../public/css/dashboard.css">
-</head>
+
+  <?php include('../includes/head.php'); ?>
+  
 <body>
 
-<div class="container-fluid">
+  <?php include('../includes/sidebar.php'); ?>
+
+  <div class="wrapper d-flex flex-column min-vh-100">
+   <?php include('../includes/header.php'); ?>
+   <?php include('../includes/cards.php'); ?>
+<!--div class="container-fluid">
   <div class="row min-vh-100">
     <nav class="col-md-3 col-lg-2 sidebar">
       <a href="#" class="active">🏠 Dashboard</a>
@@ -89,8 +91,8 @@ logAction("Accessed Admin Dashboard Page");
       </div>
     </main>
   </div>
+</div-->
 </div>
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<!--script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script-->
 </body>
 </html>

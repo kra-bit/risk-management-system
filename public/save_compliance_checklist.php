@@ -31,7 +31,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     logAction("Submitted compliance checklist");
 
     // Redirect
-    header("Location: compliance_checklist.php?success=1");
+    header("Location: ../coreui/compliance_checklist.php?success=1");
     exit();
 } else {
     header("HTTP/1.1 405 Method Not Allowed");

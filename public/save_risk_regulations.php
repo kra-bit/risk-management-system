@@ -36,12 +36,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         logAction("Mapped regulations to RiskID = $riskID");
 
         // Redirect with success
-        header("Location: map_regulation.php?success=1&RiskID=$riskID");
+        header("Location: ../coreui/map_regulations.php?success=1&RiskID=$riskID");
         exit;
 
     } else {
         // Redirect with error
-        header("Location: map_regulation.php?error=1");
+        header("Location: ../coreui/map_regulations.php?error=1");
         exit;
     }
 } else {

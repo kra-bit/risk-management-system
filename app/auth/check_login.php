@@ -2,8 +2,8 @@
 session_start();
 require_once __DIR__ . '/../../app/includes/connect.php'; // Database connection file
 
-if (!isset($_SESSION['user_id'])) {
-    header("Location: ./login.php");
+if (!isset($_SESSION['username'])) {
+    header("Location: authentication/login.php");
     exit();
 }
 

@@ -1,19 +1,19 @@
 <?php
 // Autoload Composer packages (like vlucas/phpdotenv)
-require_once __DIR__ . '/../../vendor/autoload.php';
+require_once __DIR__ . '../../../vendor/autoload.php';
 
 use Dotenv\Dotenv;
 
 // Load .env variables
-$dotenv = Dotenv::createImmutable(__DIR__ . '/../../');
+$dotenv = Dotenv::createImmutable(__DIR__ . '../../../');
 $dotenv->load();
 
 // Read DB settings from .env
-$serverName = $_ENV['DB_HOST'] ?? 'localhost\SQLEXPRESS';
+$serverName = $_ENV['DB_HOST'];
 $connectionOptions = [
-    "Database"     => $_ENV['DB_DATABASE'] ?? 'erms_db',
-    "Uid"          => $_ENV['DB_USERNAME'] ?? 'sa',
-    "PWD"          => $_ENV['DB_PASSWORD'] ?? '',
+    "Database"     => $_ENV['DB_DATABASE'],
+    "Uid"          => $_ENV['DB_USERNAME'],
+    "PWD"          => $_ENV['DB_PASSWORD'],
     "CharacterSet" => "UTF-8"
 ];
 

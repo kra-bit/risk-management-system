@@ -39,7 +39,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
             echo "</li>";
             $skipped++;
         } else {
-            header('Location:controls_dashboard.php?success=1');
+            header('Location:../coreui/controls_dashboard.php?success=1');
             echo "<li>✅ RiskID $riskID - Updated successfully</li>";
             $imported++;
         }
@@ -47,6 +47,6 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 
     echo "</ul>";
     echo "<div><strong>Result:</strong> $imported updated, $skipped skipped.</div>";
-    echo "<a href='assess_controls.php' class='btn btn-primary mt-3'>⬅️ Back to Assessment</a>";
+    echo "<a href='../coreui/assess_controls.php' class='btn btn-primary mt-3'>⬅️ Back to Assessment</a>";
 }
 ?>
